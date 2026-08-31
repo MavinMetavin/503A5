@@ -1,3 +1,6 @@
+// route --> path
+
+
 const express = require('express');
 // controller
 const {getHospitals, getHospital, createHospital, updateHospital, deleteHospital} = require('../controllers/hospitals');
