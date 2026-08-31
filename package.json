@@ -1,14 +1,14 @@
 {
-  "name": "a4-mavinmetavin",
+  "name": "503A5",
   "version": "1.0.0",
   "description": "",
-  "homepage": "https://github.com/2110503-69CP/a4-MavinMetavin#readme",
+  "homepage": "https://github.com/MavinMetavin/503A5#readme",
   "bugs": {
-    "url": "https://github.com/2110503-69CP/a4-MavinMetavin/issues"
+    "url": "https://github.com/MavinMetavin/503A5/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/2110503-69CP/a4-MavinMetavin.git"
+    "url": "git+https://github.com/MavinMetavin/503A5.git"
   },
   "license": "ISC",
   "author": "",
@@ -21,6 +21,7 @@
   "dependencies": {
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "mongodb": "^7.6.0",
     "mongoose": "^9.9.4"
   },
   "devDependencies": {
