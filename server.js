@@ -22,6 +22,9 @@ const app = express();
 //     res.status(200).json({success:true, msg:'show all hospitals'});
 // });
 
+// body parser
+app.use(express.json());
+
 // Mount routers
 app.use("/api/v1/hospitals", hospitals);
 
