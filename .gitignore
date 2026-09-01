@@ -4,6 +4,6 @@ node_modules/*
 # ignore config file
 config/config.env
 
-github/
-__tests__/
-autogrades.js
+# github/
+# __tests__/
+# autogrades.js
